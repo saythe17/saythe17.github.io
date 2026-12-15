@@ -397,3 +397,5 @@ h2.services-heading { text-decoration-color: rgba(139, 145, 135, 0.6); }
 @media (prefers-reduced-motion: reduce) {
   .publications-original > tbody > tr > td { transition: none; }
 }
+
+.phd-callout { border-left: 3px solid #8a9a78; color: #5d7050; padding: 2px 0 2px 12px; }
